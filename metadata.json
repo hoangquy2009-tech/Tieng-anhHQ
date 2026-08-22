@@ -1,0 +1,8 @@
+{
+  "name": "Remix Công cụ AI 3.1: TẠO ĐỀ THI THỬ TN THPT MÔN TIẾNG ANH 2026 (HoangQuy.Net)",
+  "description": "Expert English Exam Creator for the Vietnamese High School Graduation Exam (2025 Format). Generates 40-question tests with detailed explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
